@@ -13,7 +13,7 @@ state before acting.
 
 ## User overlay
 
-- Use the main account; never send email unless explicitly asked.
+- Use the main account. Never send email unless the user saw the exact copy and approved it, or clearly said to skip review.
 - Compose HTML with Gmail-native styling. Reply drafts use reply-all and a
   visible quote; verify the full timeline, recipients, thread, and attachments.
   `gmail drafts create --reply-to-message-id` needs `--quote` explicitly. When
@@ -268,7 +268,7 @@ succeeded but the sent message omitted the recipient entirely and its raw Sent
 metadata had no `Bcc` header. To move a visible recipient to Bcc, first try
 `--bcc person@example.com` without `--remove`, then verify the raw sent-message
 headers. For sensitive recipient changes, inspect `To`, `Cc`, and `Bcc` after
-sending; if the Bcc recipient was omitted, send them a separate private note.
+sending; if the Bcc recipient was omitted, draft a separate private note to them and get it approved before sending.
 
 ## Discovery
 

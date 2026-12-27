@@ -35,7 +35,6 @@ Rebuild after pulling changes with `npm run build` (or run `npm run dev` for a w
 | --- | --- |
 | `bro` | Restates the last message in plain language |
 | `browser-use` | Drives a real browser through the browser-use CLI |
-| `claude-codex-tmux` | Reads or messages Claude Code / Codex sessions running in tmux |
 | `context7` | Looks up current library docs via Context7 |
 | `deep-research-pdf` | Builds a verified reading list and renders it as a PDF |
 | `diff-review` | Reviews diffs and PRs (adapted from opencode, MIT) |
